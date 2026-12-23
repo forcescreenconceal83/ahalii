@@ -1,6 +1,6 @@
 # Core LLM & Orchestration
 # Pi's in-process agent loop (Python port). The trading turn stays in AgentLoop.
-pi-py-agent-core>=0.84.1,<0.85
+pi-py-agent-core>=0.84.1,<0.86
 rich>=13.0.0
 prompt_toolkit>=3.0.0
 pyyaml>=6.0.0
@@ -9,7 +9,7 @@ langchain-core>=1.0.0,<2
 langchain-openai>=1.0.0,<2
 # optional: pip install "vibe-trading-ai[deepseek]" — native DeepSeek adapter (langchain-deepseek)
 # optional: pip install "vibe-trading-ai[anthropic]" — native Anthropic Messages API adapter (langchain-anthropic)
-langgraph>=1.2.5,<1.3
+langgraph>=1.2.5,<1.4
 langgraph-checkpoint>=2.1.0,<5
 python-dotenv>=1.0.0
 httpx>=0.28.0
